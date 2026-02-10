@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            .p1 {
+                front-size: 12px;
+            }
+            
+            .p2 {
+                front-size: 32px;
+            }
+            
+            .p3 {
+                front-size:80px;
+            }
+           </style>
+           </head>
+           <body>
+            
+            <p class= p1>paragraph1</p>
+            <p class= p2>paragraph2</p>
+            <p class= p3>paragraph3</p>
+
+           </body>
+           </html>
+        
